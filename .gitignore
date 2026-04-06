@@ -1,7 +1,6 @@
 ### Maven ###
 target/
-!**/src/main/**/target/
-!**/src/test/**/target/
+.allure/
 
 ### Maven Wrapper ###
 .mvn/wrapper/maven-wrapper.jar
